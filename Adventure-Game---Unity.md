@@ -1,8 +1,8 @@
 # **Welcome to the Adventure-Game-Unity wiki!**
 
-## This is a Project Two of my Classmates and I are Working on. 
+> This is a Project Two of my Classmates and I are Working on. 
 
-### The Game is about 40 - 60% Done.
+> The Game is about 40 - 60% Done.
 
 ***
 
