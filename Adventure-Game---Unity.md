@@ -14,7 +14,7 @@ This is our First Game. Helpful Comments are Allowed but Please be Easy as it is
 
 Shout out to @MrClarkeSoftware
 
-Shout out to the Game Developer -
+Shout out to the Game Developers -
 * Matthew
 * David
 * Bobby
